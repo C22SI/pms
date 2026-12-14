@@ -1,0 +1,122 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#1f4e8c"/>
+    </marker>
+    <linearGradient id="blueBox" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#4f7fd6"/>
+      <stop offset="100%" stop-color="#376cc7"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.14"/>
+    </filter>
+    <style>
+      .title { font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", Arial, sans-serif; font-size: 44px; font-weight: 800; fill: #14213d; }
+      .label { font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", Arial, sans-serif; font-size: 26px; font-weight: 700; fill: #14213d; }
+      .boxText { font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", Arial, sans-serif; font-size: 28px; font-weight: 700; fill: white; }
+      .grayText { font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", Arial, sans-serif; font-size: 28px; font-weight: 700; fill: #333; }
+      .smallTitle { font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", Arial, sans-serif; font-size: 27px; font-weight: 800; fill: #0d3f91; }
+      .smallTitleGreen { font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", Arial, sans-serif; font-size: 27px; font-weight: 800; fill: #23723a; }
+      .desc { font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", Arial, sans-serif; font-size: 19px; font-weight: 500; fill: #222; }
+      .orangeTitle { font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", Arial, sans-serif; font-size: 28px; font-weight: 800; fill: #e67e22; }
+      .node { rx: 8; filter: url(#shadow); }
+      .arrowLine { stroke: #1f4e8c; stroke-width: 4; fill: none; marker-end: url(#arrow); }
+      .thinArrow { stroke: #1f4e8c; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="1600" height="900" fill="#ffffff"/>
+  <text x="800" y="62" text-anchor="middle" class="title">服务产品配置引擎</text>
+
+  <!-- Main flow labels -->
+  <text x="130" y="230" text-anchor="middle" class="label">服务单元</text>
+  <rect x="40" y="260" width="190" height="88" class="node" fill="url(#blueBox)" stroke="#1f56b5" stroke-width="2"/>
+  <text x="135" y="315" text-anchor="middle" class="boxText">服务单元A</text>
+
+  <path d="M240 304 L305 304" class="arrowLine"/>
+
+  <text x="410" y="230" text-anchor="middle" class="label">服务单元</text>
+  <rect x="320" y="260" width="190" height="88" class="node" fill="url(#blueBox)" stroke="#1f56b5" stroke-width="2"/>
+  <text x="415" y="315" text-anchor="middle" class="boxText">服务单元B</text>
+
+  <path d="M520 304 L580 304" class="arrowLine"/>
+
+  <!-- Zip rule box -->
+  <rect x="590" y="98" width="285" height="340" rx="10" fill="#ffffff" stroke="#2d6cdf" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <text x="732" y="136" text-anchor="middle" class="smallTitle">邮编分区规则</text>
+  <text x="732" y="166" text-anchor="middle" class="desc" font-weight="700">根据邮编选择</text>
+
+  <rect x="625" y="205" width="215" height="62" rx="7" fill="url(#blueBox)" stroke="#1f56b5" stroke-width="2"/>
+  <text x="732" y="246" text-anchor="middle" class="boxText">服务单元C1</text>
+  <rect x="625" y="285" width="215" height="62" rx="7" fill="#e6e8ec" stroke="#c3c8d0" stroke-width="2"/>
+  <text x="732" y="326" text-anchor="middle" class="grayText">服务单元C2</text>
+  <rect x="625" y="365" width="215" height="62" rx="7" fill="#e6e8ec" stroke="#c3c8d0" stroke-width="2"/>
+  <text x="732" y="406" text-anchor="middle" class="grayText">服务单元C3</text>
+
+  <path d="M885 304 L945 304" class="arrowLine"/>
+
+  <!-- Complex rule/service group box -->
+  <text x="1110" y="125" text-anchor="middle" class="smallTitleGreen">服务组合 / 复杂选定规则</text>
+  <text x="1110" y="156" text-anchor="middle" class="desc" font-weight="700">业务规则选定一个</text>
+  <rect x="968" y="188" width="300" height="245" rx="10" fill="#ffffff" stroke="#2c8a42" stroke-width="2.5"/>
+
+  <rect x="997" y="215" width="240" height="62" rx="7" fill="#e6e8ec" stroke="#c3c8d0" stroke-width="2"/>
+  <text x="1117" y="256" text-anchor="middle" class="grayText">服务单元X1</text>
+  <rect x="997" y="295" width="240" height="62" rx="7" fill="url(#blueBox)" stroke="#1f56b5" stroke-width="2"/>
+  <text x="1117" y="336" text-anchor="middle" class="boxText">服务单元X2</text>
+  <rect x="997" y="375" width="240" height="62" rx="7" fill="#e6e8ec" stroke="#c3c8d0" stroke-width="2"/>
+  <text x="1117" y="416" text-anchor="middle" class="grayText">服务单元X3</text>
+
+  <path d="M1278 304 L1365 304" class="arrowLine"/>
+
+  <text x="1450" y="230" text-anchor="middle" class="label">服务单元</text>
+  <rect x="1368" y="260" width="190" height="88" class="node" fill="url(#blueBox)" stroke="#1f56b5" stroke-width="2"/>
+  <text x="1463" y="315" text-anchor="middle" class="boxText">服务单元C</text>
+
+  <!-- Product path band -->
+  <path d="M50 480 L1510 480 L1565 520 L1510 560 L50 560 Z" fill="#d9e9ff"/>
+  <text x="800" y="533" text-anchor="middle" class="smallTitle">产品链路（示例实际执行路径：A → B → C1 → X2 → C）</text>
+
+  <!-- Definition cards -->
+  <rect x="55" y="590" width="455" height="145" rx="12" fill="#ffffff" stroke="#2d6cdf" stroke-width="2"/>
+  <rect x="85" y="630" width="55" height="55" rx="8" fill="#4f7fd6"/>
+  <text x="112.5" y="668" text-anchor="middle" font-family="Arial" font-size="34" font-weight="700" fill="white">□</text>
+  <text x="165" y="628" class="smallTitle">服务单元</text>
+  <text x="165" y="666" class="desc">由供应商提供的具体服务，</text>
+  <text x="165" y="696" class="desc">是产品链路中最小的履约能力单元。</text>
+
+  <rect x="540" y="590" width="485" height="145" rx="12" fill="#ffffff" stroke="#2d6cdf" stroke-width="2"/>
+  <text x="610" y="670" text-anchor="middle" font-family="Arial" font-size="70" fill="#4f7fd6">⌖</text>
+  <text x="690" y="628" class="smallTitle">邮编分区规则</text>
+  <text x="690" y="666" class="desc">根据目的地邮编，在多个服务单元中</text>
+  <text x="690" y="696" class="desc">选择一个具体服务单元使用。</text>
+
+  <rect x="1055" y="590" width="495" height="145" rx="12" fill="#ffffff" stroke="#2c8a42" stroke-width="2"/>
+  <text x="1120" y="670" text-anchor="middle" font-family="Arial" font-size="66" fill="#4f9b57">▰</text>
+  <text x="1190" y="628" class="smallTitleGreen">服务组合（复杂选定规则）</text>
+  <text x="1190" y="666" class="desc">多个类似服务单元的备选集，</text>
+  <text x="1190" y="696" class="desc">最终由配载、成本、时效等业务规则选定一个。</text>
+
+  <!-- Product definition -->
+  <rect x="55" y="765" width="1495" height="95" rx="12" fill="#fffaf2" stroke="#f2a23a" stroke-width="2"/>
+  <text x="165" y="805" class="orangeTitle">产品定义</text>
+  <text x="165" y="840" class="desc">产品是由多个服务单元、邮编分区节点或服务组合节点，按照业务顺序链接组合而成。</text>
+
+  <!-- mini flow -->
+  <rect x="710" y="793" width="110" height="38" rx="5" fill="#ffffff" stroke="#2d6cdf" stroke-width="1.5"/>
+  <text x="765" y="819" text-anchor="middle" class="desc">服务单元A</text>
+  <path d="M825 812 L865 812" class="thinArrow"/>
+  <rect x="870" y="793" width="110" height="38" rx="5" fill="#ffffff" stroke="#2d6cdf" stroke-width="1.5"/>
+  <text x="925" y="819" text-anchor="middle" class="desc">服务单元B</text>
+  <path d="M985 812 L1025 812" class="thinArrow"/>
+  <rect x="1030" y="785" width="135" height="54" rx="5" fill="#ffffff" stroke="#2d6cdf" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="1097" y="809" text-anchor="middle" class="desc">邮编分区规则</text>
+  <text x="1097" y="832" text-anchor="middle" class="desc">选出C1</text>
+  <path d="M1170 812 L1210 812" class="thinArrow"/>
+  <rect x="1215" y="785" width="135" height="54" rx="5" fill="#ffffff" stroke="#2c8a42" stroke-width="1.5"/>
+  <text x="1282" y="809" text-anchor="middle" class="desc">服务组合</text>
+  <text x="1282" y="832" text-anchor="middle" class="desc">选出X2</text>
+  <path d="M1355 812 L1395 812" class="thinArrow"/>
+  <rect x="1400" y="793" width="110" height="38" rx="5" fill="#ffffff" stroke="#2d6cdf" stroke-width="1.5"/>
+  <text x="1455" y="819" text-anchor="middle" class="desc">服务单元C</text>
+</svg>
